@@ -3,3 +3,6 @@
 ## 使い方
 
 あなたの名前を入力して診断するボタンを押してください。
+
+[リンク](https://ww894.github.io/assessment/assessment.html)
+
